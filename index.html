@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete™ · For heavy days.</title>
+<meta name="description" content="Face wash, moisturiser and balm stick for heavy days. Pour No. 001, London.">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/league-spartan.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Spartan;src:url(assets/league-spartan.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/inter.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Plex;src:url(assets/ibm-plex-mono.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{
+  --blue:#132EEB;--black:#111111;--white:#FFFFFF;--paper:#EEECE7;--raw:#D9D5CC;
+  --head:Spartan,"Arial Black",sans-serif;--body:Inter,system-ui,sans-serif;--data:Plex,ui-monospace,monospace;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--black);font:17px/1.55 var(--body)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--head);text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+h1{font-size:clamp(56px,min(9vw,12vh),132px)}
+h2{font-size:clamp(40px,6vw,84px)}
+h3{font-size:32px}
+.data{font:500 12px/1.5 var(--data);letter-spacing:.12em;text-transform:uppercase}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px var(--pad);flex-wrap:wrap}
+header b{font:800 24px var(--head);color:var(--blue);letter-spacing:.025em}
+header a{color:inherit;text-decoration:none;border-bottom:2px solid var(--blue);padding-bottom:2px}
+.hero{display:grid;grid-template-columns:1fr 1fr;height:calc(100svh - 65px);min-height:640px;background:var(--white)}
+.hero>div{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:clamp(16px,3vh,28px);padding:clamp(20px,4vh,72px) var(--pad)}
+.hero .logo{width:min(330px,72%,32vh)}
+.hero figure{position:relative;min-height:420px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.btn{display:inline-block;background:var(--blue);color:var(--white);font:800 17px var(--head);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;padding:17px 28px 14px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+section{padding:clamp(64px,9vw,128px) var(--pad)}
+.intro{max-width:34em;margin-top:24px;font-size:19px}
+.range{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.range article{background:var(--white);border-top:8px solid var(--blue);padding:28px;display:flex;flex-direction:column;gap:14px}
+.range article p:last-child{margin-top:auto;padding-top:20px;border-top:1px solid var(--raw)}
+.day{background:var(--black);color:var(--white)}
+.day s{color:#8A8A85}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:48px;max-width:1100px}
+.end{background:var(--blue);color:var(--white);text-align:center;display:flex;flex-direction:column;align-items:center;gap:28px}
+.end img{width:min(260px,60%)}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;height:auto;min-height:0}
+  .hero .logo{width:min(280px,72%)}
+  .hero figure{min-height:0;aspect-ratio:4/5}
+  .range{grid-template-columns:1fr}
+}
+@media (max-width:520px){.shots{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <b>CONCRETE™</b>
+  <a class="data" href="#range">Pour No. 001</a>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <img class="logo" src="assets/logo-blue.webp" width="900" height="817" alt="Concrete logo: a worker swinging a sledgehammer">
+    <h1>For heavy<br>days.</h1>
+    <p>Skin essentials for long, physical, relentless days. Two minutes, twice a day.</p>
+    <a class="btn" href="#range">See the kit</a>
+  </div>
+  <figure><img src="assets/toolbox.webp" width="1000" height="1250" fetchpriority="high" alt="A hand reaching into a blue toolbox"></figure>
+</div>
+
+<section id="range">
+  <p class="data">Pour No. 001 · Coming 2027</p>
+  <h2>Three things.<br>That's the job.</h2>
+  <p class="intro">Wash it off, put some back, keep the stick in your chest pocket.</p>
+  <div class="range">
+    <article>
+      <h3>Strip</h3>
+      <p class="data">Face wash</p>
+      <p>Washes off sweat, dust and grime.</p>
+      <p class="data">Morning and night</p>
+    </article>
+    <article>
+      <h3>Cure</h3>
+      <p class="data">Moisturiser</p>
+      <p>Moisturises. Softens dry, tight skin.</p>
+      <p class="data">Morning and night</p>
+    </article>
+    <article>
+      <h3>Rebar</h3>
+      <p class="data">Balm stick</p>
+      <p>Protects lips and exposed skin from drying wind and cold.</p>
+      <p class="data">Lives in your pocket</p>
+    </article>
+  </div>
+</section>
+
+<section class="day">
+  <h2><s>Soft.</s> Handled.</h2>
+  <p class="intro">We make things for the working day itself, not the escape from it.</p>
+  <div class="shots">
+    <img src="assets/tea.webp" width="800" height="1000" loading="lazy" alt="Off duty: a mug of tea, biscuits, a sudoku book and a remote">
+    <img src="assets/intray.webp" width="800" height="1000" loading="lazy" alt="Monday: a hand in a full office in-tray">
+  </div>
+</section>
+
+<section class="end">
+  <img src="assets/logo-white.webp" width="900" height="817" loading="lazy" alt="Concrete">
+  <h2>Pour. Set. Repeat.</h2>
+</section>
+</main>
+
+<footer class="data">
+  <span>Concrete™</span>
+  <span>For heavy days.</span>
+  <span>London · コンクリート</span>
+</footer>
+
+</body>
+</html>
